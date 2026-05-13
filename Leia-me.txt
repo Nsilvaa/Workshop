@@ -1,0 +1,6 @@
+Site para estetica automotiva com vários serviços e Produtos para todo os tipos de carros
+Quero cores claras e divertidas, algo que atraia o publico alvo, com efeitos visuais
+Por enquanto quero só html, css e Javascript simulando um comércio eletrônico real
+Quero imagens publicas reais
+Quero que as pessoas consigam inserir produtos no carrinho e simular uma compra
+Quero que as pessoas consigam agendar serviços atraves de um link para whatsapp
